@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     database_url: str = "mysql+aiomysql://root:123456@127.0.0.1:3306/school?charset=utf8"
 
     # 通义大模型
-    tongyi_api_key: str = "sk-b5c348777e364b2599981eb2528f5b2a"
+    tongyi_api_key: str = "填写你的密钥"
     tongyi_base_url: str = "https://dashscope.aliyuncs.com/compatible-mode/v1"
     tongyi_model: str = "qwen-plus"
     tongyi_temperature: float = 0.7
